@@ -5,6 +5,27 @@
   <groupId>com.shaninfotech.gitJavaApp</groupId>
   <artifactId>GitApp</artifactId>
   <version>0.0.1-SNAPSHOT</version>
+  <build>
+    <plugins>
+
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-jar-plugin</artifactId>
+            <version>3.4.2</version>
+
+            <configuration>
+                <archive>
+                    <manifest>
+                        <mainClass>
+                            com.shanInfotech.gitApp.GitJava
+                        </mainClass>
+                    </manifest>
+                </archive>
+            </configuration>
+        </plugin>
+
+    </plugins>
+</build>
   <packaging>jar</packaging>
 
   <name>GitApp</name>
